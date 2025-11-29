@@ -1,0 +1,166 @@
+NIST SP 800-53 Revision 5
+Security and Privacy Controls for Information Systems and Organizations
+Abridged Demonstration Version (Approx. 5 Pages)
+
+---------------------------------------------------------
+1. INTRODUCTION
+---------------------------------------------------------
+This abridged version of NIST SP 800-53 Rev5 summarizes core security and privacy controls suitable for mid-sized organizations or for demonstration purposes in automated audit systems. The full standard contains hundreds of controls; this version focuses on fundamental requirements across Access Control, Audit & Accountability, Configuration Management, Incident Response, Risk Assessment, and System & Information Integrity.
+
+All controls retain their NIST identifiers (e.g., AC-1, RA-5) and short-form descriptions. The purpose of this abridged version is to create a realistic test input for compliance automation tools such as AuditSense.
+
+---------------------------------------------------------
+2. CONTROL FAMILIES (ABRIDGED)
+---------------------------------------------------------
+The following control families are included:
+
+- AC: Access Control
+- AT: Awareness and Training
+- AU: Audit and Accountability
+- CM: Configuration Management
+- IR: Incident Response
+- MP: Media Protection
+- PE: Physical and Environmental Protection
+- PL: Planning
+- RA: Risk Assessment
+- SC: System and Communications Protection
+- SI: System and Information Integrity
+
+---------------------------------------------------------
+3. CONTROLS (SELECTED)
+---------------------------------------------------------
+
+---------------------------------------------------------
+ACCESS CONTROL (AC)
+---------------------------------------------------------
+
+AC-1: ACCESS CONTROL POLICY AND PROCEDURES
+Organizations must develop, document, and disseminate an access control policy that addresses purpose, scope, roles, responsibilities, and compliance. Procedures must be implemented to facilitate the effective implementation of the policy.
+
+AC-2: ACCOUNT MANAGEMENT
+Organizations must identify and manage system accounts, establish conditions for group and role memberships, specify authorized users, and monitor account usage. Accounts must be reviewed periodically and removed when no longer needed.
+
+AC-3: ACCESS ENFORCEMENT
+Systems must enforce approved authorizations for logical access to system resources based on organizational policies.
+
+AC-5: SEPARATION OF DUTIES
+Organizations must separate critical duties to reduce the risk of fraud or error. No individual should be able to perform conflicting roles.
+
+AC-6: LEAST PRIVILEGE
+Organizations must employ the principle of least privilege, granting users only the access necessary to accomplish their tasks. Privileged access must be authorized and monitored.
+
+AC-7: UNSUCCESSFUL LOGIN ATTEMPTS
+Systems must enforce a limit of unsuccessful login attempts and automatically lock accounts after reaching the threshold.
+
+AC-17: REMOTE ACCESS
+Remote access must be authorized, monitored, and protected using secure communication mechanisms.
+
+---------------------------------------------------------
+AWARENESS AND TRAINING (AT)
+---------------------------------------------------------
+
+AT-1: SECURITY AWARENESS POLICY AND PROCEDURES
+Organizations must develop and maintain a security awareness and training policy that outlines roles, responsibilities, and guidance for security education.
+
+AT-2: LITERACY AND AWARENESS TRAINING
+All personnel must receive basic security training appropriate for their roles.
+
+AT-3: ROLE-BASED SECURITY TRAINING
+Personnel with assigned security responsibilities must receive specialized training related to their duties.
+
+---------------------------------------------------------
+AUDIT AND ACCOUNTABILITY (AU)
+---------------------------------------------------------
+
+AU-2: AUDIT EVENTS
+Organizations must determine which system events require auditing and implement logging for those events. This includes authentication, authorization changes, privilege use, and administrative actions.
+
+AU-3: CONTENT OF AUDIT RECORDS
+Audit records must contain sufficient detail, including timestamp, source, event type, user identity, and outcome.
+
+AU-6: AUDIT REVIEW, ANALYSIS, AND REPORTING
+Audit logs must be reviewed and analyzed for suspicious activity. Findings must be reported to the appropriate personnel.
+
+AU-8: TIME STAMPS
+Systems must use synchronized time sources to ensure accurate timestamping of events.
+
+---------------------------------------------------------
+CONFIGURATION MANAGEMENT (CM)
+---------------------------------------------------------
+
+CM-1: CONFIGURATION MANAGEMENT POLICY AND PROCEDURES
+Organizations must implement a configuration management policy addressing roles, responsibilities, and compliance expectations.
+
+CM-2: BASELINE CONFIGURATION
+A current, approved baseline configuration of systems must be established and maintained.
+
+CM-3: CONFIGURATION CHANGE CONTROL
+Changes to systems must be documented, approved, tested, and tracked.
+
+CM-6: CONFIGURATION SETTINGS
+Organizations must implement security configuration settings for all IT systems and enforce them consistently.
+
+---------------------------------------------------------
+INCIDENT RESPONSE (IR)
+---------------------------------------------------------
+
+IR-1: INCIDENT RESPONSE POLICY AND PROCEDURES
+Organizations must develop and maintain an incident response policy and corresponding procedures.
+
+IR-2: INCIDENT RESPONSE TRAINING
+Personnel with incident response roles must be trained annually.
+
+IR-4: INCIDENT HANDLING
+Organizations must implement processes for detecting, analyzing, containing, mitigating, and recovering from incidents.
+
+IR-6: INCIDENT REPORTING
+All incidents must be reported to designated authorities in a timely manner.
+
+---------------------------------------------------------
+RISK ASSESSMENT (RA)
+---------------------------------------------------------
+
+RA-2: SECURITY CATEGORIZATION
+Organizations must categorize information systems based on impact levels for confidentiality, integrity, and availability.
+
+RA-3: RISK ASSESSMENT
+Regular risk assessments must identify threats, vulnerabilities, likelihood, and impact.
+
+RA-5: VULNERABILITY MONITORING AND SCANNING
+Organizations must scan systems for vulnerabilities and remediate findings.
+
+---------------------------------------------------------
+SYSTEM AND COMMUNICATION PROTECTION (SC)
+---------------------------------------------------------
+
+SC-7: BOUNDARY PROTECTION
+Organizations must monitor and control communications at external boundaries.
+
+SC-12: CRYPTOGRAPHIC KEY ESTABLISHMENT AND MANAGEMENT
+Keys must be generated, distributed, stored, and destroyed in accordance with policy.
+
+SC-13: CRYPTOGRAPHIC PROTECTION
+Cryptographic mechanisms must be used to protect information, including data-in-transit.
+
+SC-28: PROTECTION OF INFORMATION AT REST
+Organizations must protect stored information using appropriate encryption and access control.
+
+---------------------------------------------------------
+SYSTEM AND INFORMATION INTEGRITY (SI)
+---------------------------------------------------------
+
+SI-2: FLAW REMEDIATION
+Organizations must identify, report, and correct flaws in systems and applications through patching.
+
+SI-3: MALICIOUS CODE PROTECTION
+Anti-malware capabilities must be deployed and updated regularly.
+
+SI-4: SYSTEM MONITORING
+Systems must be monitored for indicators of attack or compromise.
+
+SI-5: SECURITY ALERTS AND ADVISORIES
+Organizations must receive, assess, and respond to relevant security alerts and advisories.
+
+---------------------------------------------------------
+END OF ABRIDGED NIST 800-53 DOCUMENT
+---------------------------------------------------------

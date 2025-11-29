@@ -1,0 +1,156 @@
+AcmeCorp Information Security and Privacy Program
+Corporate Security Policy — Version 1.0
+Effective Date: January 2025
+
+---------------------------------------------------------
+1. INTRODUCTION
+---------------------------------------------------------
+AcmeCorp is committed to maintaining the confidentiality, integrity, and availability of its information assets. This policy outlines the minimum security, operational, and privacy requirements for all employees, contractors, vendors, and business partners.
+
+The policy aligns with recognized security frameworks including NIST SP 800-53 Rev5, CIS Controls v8, and the NIST Cybersecurity Framework. It is reviewed annually or following significant organizational or regulatory changes.
+
+---------------------------------------------------------
+2. ROLES AND RESPONSIBILITIES
+---------------------------------------------------------
+Chief Information Security Officer (CISO):
+- Oversees the implementation of the security program.
+- Ensures compliance with relevant regulatory requirements.
+- Approves access to high-risk systems.
+
+IT Security Team:
+- Implements security controls.
+- Manages monitoring, authentication systems, vulnerability scanning, and incident response.
+
+Department Managers:
+- Ensure employees follow security procedures.
+- Review staff access rights quarterly.
+
+Employees:
+- Follow the Acceptable Use Policy (AUP).
+- Report any incident, suspicious email, or data loss event immediately.
+
+---------------------------------------------------------
+3. ACCESS CONTROL POLICY
+---------------------------------------------------------
+3.1 Account Creation and Management
+User accounts are created only after receiving a formal request through the internal Access Request System. All accounts must be associated with a unique individual or authorized service.
+
+3.2 Least Privilege
+Access is granted based on job roles. Managers must review permissions quarterly. Privileged accounts (e.g., administrators) require explicit CISO approval.
+
+3.3 Multi-Factor Authentication
+MFA is mandatory for:
+- VPN and remote access
+- Email
+- Cloud management consoles
+- Administrative accounts
+
+3.4 Failed Login Attempts
+Accounts are locked after five unsuccessful login attempts. Locked accounts can only be re-enabled by the IT Security Team.
+
+---------------------------------------------------------
+4. DATA PROTECTION POLICY
+---------------------------------------------------------
+4.1 Encryption
+All company laptops and mobile devices must use full-disk encryption. Sensitive data stored in internal systems must be encrypted using AES-256 or stronger.
+
+4.2 Data Transmission
+All data transmitted outside AcmeCorp’s internal network must be encrypted using TLS 1.2+.
+
+4.3 Data Retention
+Data retention schedules are defined by the Compliance Team. Files older than retention limits must be securely deleted.
+
+4.4 Data Leak Prevention
+Employees may not transfer company data to personal email, external drives, or unapproved cloud applications. Data Loss Prevention (DLP) systems monitor outbound email for sensitive information.
+
+---------------------------------------------------------
+5. SYSTEM CONFIGURATION & PATCHING
+---------------------------------------------------------
+5.1 Baseline Configuration
+IT maintains secure baseline configurations for all production systems. Unauthorized changes are prohibited.
+
+5.2 Patch Management
+All servers and workstations must apply security patches within:
+- 48 hours for critical updates
+- 7 days for high-severity updates
+- 30 days for all others
+
+5.3 Change Management
+System changes must follow the formal Change Control Procedure including testing, approval, and documentation.
+
+---------------------------------------------------------
+6. LOGGING & MONITORING
+---------------------------------------------------------
+6.1 Logging Requirements
+Systems must log:
+- Authentication attempts
+- Privilege escalation
+- Administrative actions
+- Configuration changes
+- Security-relevant events
+
+6.2 Log Retention
+Logs must be retained:
+- 90 days online
+- 12 months archived
+
+6.3 Monitoring
+The Security Operations Team monitors system activity for suspicious behavior, unauthorized access, and potential malware infections.
+
+---------------------------------------------------------
+7. INCIDENT RESPONSE
+---------------------------------------------------------
+7.1 Reporting
+Employees must report incidents immediately via the Incident Hotline or Service Desk.
+
+7.2 Containment and Mitigation
+IT Security uses endpoint isolation, account locking, and network segmentation to contain incidents.
+
+7.3 Forensics
+Logs and system images must be preserved for investigation. Only authorized personnel may handle evidence.
+
+7.4 Recovery
+Systems are restored based on priority:
+1. Customer-facing services
+2. Internal productivity systems
+3. Auxiliary systems
+
+---------------------------------------------------------
+8. PERSONNEL SECURITY
+---------------------------------------------------------
+8.1 Pre-Employment Screening
+All employees undergo background checks as permitted by law.
+
+8.2 Training
+Employees receive annual security awareness training covering phishing, data handling, and secure device usage.
+
+8.3 Offboarding
+Access is revoked immediately upon termination. Devices must be returned and wiped according to procedure.
+
+---------------------------------------------------------
+9. PHYSICAL SECURITY
+---------------------------------------------------------
+9.1 Facility Access
+Only authorized personnel may access secure areas. Access cards must not be shared.
+
+9.2 Visitor Management
+Visitors must sign in, display badges, and be accompanied by an employee.
+
+9.3 Environmental Controls
+Server rooms must have temperature controls, UPS power backup, and monitoring systems.
+
+---------------------------------------------------------
+10. PRIVACY AND DATA HANDLING
+---------------------------------------------------------
+10.1 Minimization
+AcmeCorp collects only the data required for legitimate business needs.
+
+10.2 Consent
+Customer data collection practices must comply with applicable privacy laws.
+
+10.3 Data Subject Rights
+Requests for data access, correction, or deletion must be handled within defined timelines.
+
+---------------------------------------------------------
+END OF ACMECORP SECURITY POLICY
+---------------------------------------------------------
